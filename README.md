@@ -27,7 +27,7 @@ HOW TO USE
 1. Inspect a casualty as normal.
 2. Press Treat to open the treatment menu, or Close (or Esc) to put the card away.
 
-Bug reports and suggestions: https://discord.gg/SsM7r8b7ae or the Github page: https://github.com/Michael4170/Medical-Triage-Card/tree/main
+Bug reports and suggestions: https://discord.gg/SsM7r8b7ae or the Github page: https://github.com/Michael4170/Medical-Triage-Card
 
 Made by Overwatch Modding. Not an official ACE release.
 
